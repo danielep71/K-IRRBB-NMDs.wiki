@@ -1,6 +1,6 @@
 # 📚 Regulatory Sources
 
-K-IRRBB relies on a short register of external sources: three regulatory texts (`REG-1` to `REG-3`) and five econometric papers (`ECO-1` to `ECO-5`). Each has an ID that the model contracts cite, and each is marked verified or not. Only `REG-1` and `REG-3` are verified, and only for the provisions listed below. A regulatory rule may be implemented only from a verified provision, recorded with its exact location and version.
+K-IRRBB-NMDs relies on a short register of external sources: three regulatory texts (`REG-1` to `REG-3`) and five econometric papers (`ECO-1` to `ECO-5`). Each has an ID that the model contracts cite, and each is marked verified or not. Only `REG-1` and `REG-3` are verified, and only for the provisions listed below. A regulatory rule may be implemented only from a verified provision, recorded with its exact location and version.
 
 > [!NOTE]
 > This wiki is a guide, not policy. Where a page differs from the repository, the repository wins. The governing document for this page is the [source register, `SOURCES.md`](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/SOURCES.md). The register cites sources by reference only; their text is never copied into the repository.

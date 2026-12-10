@@ -1,6 +1,6 @@
 # 📗 Workbook Guide
 
-The K-IRRBB workbook starts from a macro-free template, `src/workbook/IRRBB_Template.xlsx`, generated from source; the development workbook adds the VBA project, a build stamp and buttons. This page describes the sheets, their CodeNames, the named input and output areas, who writes each area and how a result status tells you whether results are current. The governing document is [`docs/WORKBOOK_CONTRACT.md`](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/WORKBOOK_CONTRACT.md) (issue [#5](https://github.com/danielep71/K-IRRBB-NMDs/issues/5)); where this page differs, the contract wins.
+The K-IRRBB-NMDs workbook starts from a macro-free template, `src/workbook/IRRBB_Template.xlsx`, generated from source; the development workbook adds the VBA project, a build stamp and buttons. This page describes the sheets, their CodeNames, the named input and output areas, who writes each area and how a result status tells you whether results are current. The governing document is [`docs/WORKBOOK_CONTRACT.md`](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/WORKBOOK_CONTRACT.md) (issue [#5](https://github.com/danielep71/K-IRRBB-NMDs/issues/5)); where this page differs, the contract wins.
 
 ## The template
 

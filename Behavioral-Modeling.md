@@ -1,6 +1,6 @@
 # 🧮 Behavioral Modeling
 
-K-IRRBB specifies three behavioral model families for non-maturity deposits: rate pass-through, stable amount and decay. Each answers a different question, uses a different technique and needs different data. All three produce **statistical** results from the data; regulatory constraints are applied afterwards, in a separate overlay. Only the decay model is built, as a draft; the rate and stable-amount models are specified, not built.
+K-IRRBB-NMDs specifies three behavioral model families for non-maturity deposits: rate pass-through, stable amount and decay. Each answers a different question, uses a different technique and needs different data. All three produce **statistical** results from the data; regulatory constraints are applied afterwards, in a separate overlay. Only the decay model is built, as a draft; the rate and stable-amount models are specified, not built.
 
 > [!NOTE]
 > This wiki is a guide, not policy. Where a page differs from the repository, the repository wins. The governing documents for this page are the [model contracts](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/MODEL_CONTRACTS.md), the [methodology roadmap](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/README.md) and the [validation plan](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/VALIDATION_PLAN.md).

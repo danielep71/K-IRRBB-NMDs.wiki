@@ -1,6 +1,6 @@
 # ⚖️ IRRBB Overview
 
-In plain terms, Interest Rate Risk in the Banking Book (IRRBB) is the risk to a bank from changes in interest rates acting on its banking book. It is looked at through two lenses: the economic value of equity (EVE) and net interest income (NII). K-IRRBB does not compute either measure. It builds the behavioral assumptions for non-maturity deposits (NMDs) that an IRRBB system consumes. This page sets out that context and marks where the repository's sources stop.
+In plain terms, Interest Rate Risk in the Banking Book (IRRBB) is the risk to a bank from changes in interest rates acting on its banking book. It is looked at through two lenses: the economic value of equity (EVE) and net interest income (NII). K-IRRBB-NMDs does not compute either measure. It builds the behavioral assumptions for non-maturity deposits (NMDs) that an IRRBB system consumes. This page sets out that context and marks where the repository's sources stop.
 
 > [!NOTE]
 > This wiki is a guide, not policy. Where a page differs from the repository, the repository wins. The governing documents for this page are the [source register](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/SOURCES.md), the [model contracts](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/MODEL_CONTRACTS.md) and the [intentional non-goals](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/REPOSITORY_STRUCTURE.md#non-goals).
@@ -58,7 +58,7 @@ Non-maturity deposits, such as current and savings accounts, have, as the name s
 
 The repository keeps the last point apart from the first two. A statistical decay horizon is not evidence that a repricing assumption is permitted ([Statistical vs Regulatory](Statistical-vs-Regulatory)).
 
-## What K-IRRBB covers
+## What K-IRRBB-NMDs covers
 
 | In scope | Out of scope |
 | --- | --- |

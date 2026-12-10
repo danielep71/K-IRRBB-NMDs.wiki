@@ -1,6 +1,6 @@
 # 🗂️ Repository Map
 
-K-IRRBB uses the `application` profile: the Excel workbook is the deliverable, built from exported VBA source in the repository and never edited as the source of truth. This page shows where each artifact lives, what each directory owns, the dependency direction between the model core, the public facade and the Excel host, and the supported public API. The governing documents are [`docs/REPOSITORY_STRUCTURE.md`](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/REPOSITORY_STRUCTURE.md) and [`docs/PUBLIC_API.txt`](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/PUBLIC_API.txt); where this page differs, they win.
+K-IRRBB-NMDs uses the `application` profile: the Excel workbook is the deliverable, built from exported VBA source in the repository and never edited as the source of truth. This page shows where each artifact lives, what each directory owns, the dependency direction between the model core, the public facade and the Excel host, and the supported public API. The governing documents are [`docs/REPOSITORY_STRUCTURE.md`](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/REPOSITORY_STRUCTURE.md) and [`docs/PUBLIC_API.txt`](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/PUBLIC_API.txt); where this page differs, they win.
 
 I accepted this structure on 2026-10-08 in [#2](https://github.com/danielep71/K-IRRBB-NMDs/issues/2) as the architecture decision: the `application` profile, the intended workflow, the canonical units and the parameter-set fields.
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏦 K-IRRBB Wiki
+# 🏦 K-IRRBB-NMDs Wiki
 
 **Non-maturity deposit behavioral models for IRRBB in Excel VBA**
 
@@ -20,7 +20,7 @@
 > and [INSTALLATION.md](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/INSTALLATION.md).
 > Where a wiki page differs from them, the repository wins.
 
-K-IRRBB builds transparent, independently tested behavioral models for
+K-IRRBB-NMDs builds transparent, independently tested behavioral models for
 **non-maturity deposits** (current and savings accounts) as they enter
 Interest Rate Risk in the Banking Book (IRRBB): how much of a deposit balance
 is stable, how fast it runs off, and how its customer rate follows market

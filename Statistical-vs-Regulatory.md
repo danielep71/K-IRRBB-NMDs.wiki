@@ -1,6 +1,6 @@
 # 🔀 Statistical vs Regulatory
 
-K-IRRBB keeps what the data say apart from what a regulation allows. The models estimate behavior from data; a separate regulatory overlay then constrains what may be used for regulatory repricing assumptions, citing each rule's source and verification status. The overlay never changes a fitted parameter, and both layers are always reported. A statistical decay horizon is never evidence that a repricing assumption is permitted.
+K-IRRBB-NMDs keeps what the data say apart from what a regulation allows. The models estimate behavior from data; a separate regulatory overlay then constrains what may be used for regulatory repricing assumptions, citing each rule's source and verification status. The overlay never changes a fitted parameter, and both layers are always reported. A statistical decay horizon is never evidence that a repricing assumption is permitted.
 
 > [!NOTE]
 > This wiki is a guide, not policy. Where a page differs from the repository, the repository wins. The governing document for this page is the [model contracts, econometric fit vs regulatory overlay](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/MODEL_CONTRACTS.md#regulatory-overlay), with the [methodology roadmap](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/README.md#regulatory-overlay) and the [source register](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/SOURCES.md).
