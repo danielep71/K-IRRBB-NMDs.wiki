@@ -35,7 +35,7 @@ A sheet name is not evidence that a function exists. Placeholder sheets are rese
 
 - Sheet **order** is part of the contract. VBA refers to a sheet by its CodeName, never by its tab name or position.
 - **Owner** is the only writer: *User* cells are typed by you (or set by a picker VBA opens); *VBA* areas are written only by VBA; *Builder* is the build stamp.
-- Every sheet has the `K-IRRBB` brand strip in `A1` and its title in `A2`. Output sheets keep `B3` for the status and rows 1–12 for title, purpose and status block; result tables start at row 13 (headers).
+- Every sheet has the `K-IRRBB-NMDs` brand strip in `A1` and its title in `A2`. Output sheets keep `B3` for the status and rows 1–12 for title, purpose and status block; result tables start at row 13 (headers).
 - **Examples are the one exception.** `EX_DecayExample` reads a `DecayExample` sheet that is not part of the contract and that the template does not have yet ([#36](https://github.com/danielep71/K-IRRBB-NMDs/issues/36)); it addresses that sheet by tab name and literal cells and never touches a contract sheet or name.
 
 ## Named areas

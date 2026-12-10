@@ -43,14 +43,16 @@ pass-through and stable-amount models are specified, not built. See
 
 ## ⚖️ Regulation
 
-What the rules and the literature say about non-maturity deposits in IRRBB,
-with the verification status of every source.
+What the rules and the literature say about IRRBB and non-maturity deposits,
+with the verification status of every source. Read the first three pages in
+order: IRRBB as a whole, then non-maturity deposits, then the decay model.
 
 | Page | What it covers |
 | --- | --- |
-| [IRRBB Overview](IRRBB-Overview) | EVE and NII, Pillar 2, outlier tests, and why NMDs matter |
+| [IRRBB Overview](IRRBB-Overview) | IRRBB as a whole: the at-a-glance poster, EVE and NII, sources of risk, shock scenarios, from balance sheet to result |
+| [Non-Maturity Deposits](Non-Maturity-Deposits) | Why NMDs need assumptions, what K-IRRBB-NMDs covers, segments, core and non-core |
+| [Decay Model](Decay-Model) | The first model: specification, contract decisions, implementation and status |
 | [Regulatory Sources](Regulatory-Sources) | The source register and which sources are verified |
-| [Non-Maturity Deposits](Non-Maturity-Deposits) | Segments, stable and non-stable, core and non-core |
 | [Core-Deposit Caps](Core-Deposit-Caps) | The standardized caps on core share and average maturity |
 | [EVE and NII Scenarios](EVE-and-NII-Scenarios) | Shock scenarios and the post-shock floor |
 | [Behavioral Modeling](Behavioral-Modeling) | Rate pass-through, stable amount and decay as concepts |
@@ -67,7 +69,6 @@ the project is developed.
 | [Repository Map](Repository-Map) | Directories, source layers and the public API |
 | [Workbook Guide](Workbook-Guide) | The template, its sheets, names and statuses |
 | [Data Import](Data-Import) | The CSV data contract, validation, reconciliation and lineage |
-| [Decay Model](Decay-Model) | Specification, implementation, status and open decisions |
 | [Test Catalogue](Test-Catalogue) | Registered and built test cases, provenance and tolerances |
 | [Excel Evidence](Excel-Evidence) | The 13-stage Excel session and the latest record |
 | [Development Workflow](Development-Workflow) | Branches, pull requests, reviews, integration and releases |

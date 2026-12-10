@@ -3,8 +3,9 @@
 **⚖️ Regulation**
 
 - 🏛️ [IRRBB Overview](IRRBB-Overview)
-- 📚 [Regulatory Sources](Regulatory-Sources)
 - 💶 [Non-Maturity Deposits](Non-Maturity-Deposits)
+- 📉 [Decay Model](Decay-Model)
+- 📚 [Regulatory Sources](Regulatory-Sources)
 - 🧱 [Core-Deposit Caps](Core-Deposit-Caps)
 - 📈 [EVE and NII Scenarios](EVE-and-NII-Scenarios)
 - 🧠 [Behavioral Modeling](Behavioral-Modeling)
@@ -16,7 +17,6 @@
 - 🗺️ [Repository Map](Repository-Map)
 - 📊 [Workbook Guide](Workbook-Guide)
 - 📥 [Data Import](Data-Import)
-- 📉 [Decay Model](Decay-Model)
 - 🧪 [Test Catalogue](Test-Catalogue)
 - ✅ [Excel Evidence](Excel-Evidence)
 - 🔧 [Development Workflow](Development-Workflow)

@@ -5,7 +5,7 @@ K-IRRBB-NMDs has no validated model. This page collects the known limitations th
 ## Known limitations (CHANGELOG, v0.2.0)
 
 - The decay model is a draft under review in [#36](https://github.com/danielep71/K-IRRBB-NMDs/issues/36). Nothing yet builds its aggregate series from an accepted import; the caller supplies the series. The rate pass-through and stable-amount models are not built.
-- Decay choices not fixed by the contract awaited my decision in #36: the treatment of censored disappearances (`W05`) in the aggregate series, the break-date convention, the median path, the diagnostic settings and the backtest horizons 1 to 12. I recorded these decisions in #36 on 2026-12-10; they are not yet written into the contract ([Decay Model](Decay-Model#decisions-recorded-in-36-on-2026-12-10)).
+- The decay choices the contract did not fix (censored disappearances in the aggregate series, the break-date convention, the median path, the diagnostic settings and the backtest horizons) are now contract decisions 11–15, decided in #36 and written into `MODEL_CONTRACTS.md` on 2026-12-10. The censoring sensitivity of decision 11 is specified but not yet built ([Decay Model](Decay-Model#contract-decisions-1115)).
 - Excel evidence covers Windows Excel 64-bit only; no 32-bit host has run the session. LibreOffice proxy runs are not Excel evidence.
 - No automated check compiles VBA, runs Excel or validates a model; passing CI is not evidence of correct IRRBB calculations.
 - The methodology is a roadmap, not a validated specification. Of its regulatory references, only `REG-1` and `REG-3` are verified.

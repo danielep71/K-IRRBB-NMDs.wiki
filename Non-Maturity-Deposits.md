@@ -1,9 +1,29 @@
 # 🏦 Non-Maturity Deposits
 
-Non-maturity deposits (NMDs) are deposits without a contractual maturity, such as current and savings accounts. For IRRBB they have to be given a behavioral profile: how much of the balance stays, for how long, and how its rate moves. This page covers how the verified source `REG-1` segments NMDs, how the repository maps that segmentation to its data, and what "core", "non-core" and "stable" mean in the toolkit.
+Non-maturity deposits (NMDs) are deposits without a contractual maturity, such as current and savings accounts. For IRRBB they have to be given a behavioral profile: how much of the balance stays, for how long, and how its rate moves. This page follows [IRRBB Overview](IRRBB-Overview) and narrows it to NMDs: why they need assumptions, what K-IRRBB-NMDs covers, how the verified source `REG-1` segments them, how the repository maps that segmentation to its data, and what "core", "non-core" and "stable" mean in the toolkit. The first model built, the decay model, has its own page: [Decay Model](Decay-Model).
 
 > [!NOTE]
 > This wiki is a guide, not policy. Where a page differs from the repository, the repository wins. The governing documents for this page are the [source register](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/SOURCES.md), the [data contract, segmentation](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/DATA_CONTRACT.md#segmentation) and the [model contracts, regulatory overlay](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/MODEL_CONTRACTS.md#regulatory-overlay).
+
+## Why NMDs need behavioral assumptions
+
+NMDs have, as the name says, no contractual maturity, and the customer rate on the non-indexed accounts is administered by the bank rather than set by a formula. An IRRBB system still has to place these balances in time and know how their rate responds to the market. That takes behavioral assumptions:
+
+- **How much stays, and for how long:** the stable-amount and decay models ([Behavioral Modeling](Behavioral-Modeling), [Decay Model](Decay-Model)).
+- **How the customer rate follows the market rate:** the rate pass-through model.
+- **What regulation allows to be assumed:** the core-deposit caps of `REG-1` ([Core Deposit Caps](Core-Deposit-Caps)).
+
+The repository keeps the last point apart from the first two. A statistical decay horizon is not evidence that a repricing assumption is permitted ([Statistical vs Regulatory](Statistical-vs-Regulatory)).
+
+## What K-IRRBB-NMDs covers
+
+| In scope | Out of scope |
+| --- | --- |
+| Behavioral models for NMDs: rate pass-through, stable amount, decay | Full EVE, NII and outlier-test computation, repricing gaps |
+| A regulatory overlay kept separate from the fit | Model approval and regulatory sign-off |
+| Independent numerical tests | Other behavioral assumptions, such as loan prepayment |
+
+Only the decay model is built, as the draft `DECAY-1.0-draft`. It is not validated and is under review in [#36](https://github.com/danielep71/K-IRRBB-NMDs/issues/36). The rate and stable-amount models are specified, not built.
 
 ## Segmentation in REG-1
 
@@ -67,4 +87,6 @@ Accounts whose rate follows a contractual formula carry the `indexed` flag. They
 
 ---
 
-**Related pages:** [IRRBB Overview](IRRBB-Overview) · [Core Deposit Caps](Core-Deposit-Caps) · [Behavioral Modeling](Behavioral-Modeling) · [Statistical vs Regulatory](Statistical-vs-Regulatory) · [Data Import](Data-Import) · [Decay Model](Decay-Model)
+← **Previous:** [IRRBB Overview](IRRBB-Overview) · **Next:** [Decay Model](Decay-Model) →
+
+**Related pages:** [Core Deposit Caps](Core-Deposit-Caps) · [Behavioral Modeling](Behavioral-Modeling) · [Statistical vs Regulatory](Statistical-vs-Regulatory) · [Data Import](Data-Import)
