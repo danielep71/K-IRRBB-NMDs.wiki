@@ -83,7 +83,7 @@ The **exceedance rate** is compared with the stated tail probability $1 - c$. Th
 
 - The decay model has **no rate input**: rate scenarios reach the behavioral profile only through the stable-amount and rate models. This limitation is stated with every decay result.
 - The band leaves out parameter uncertainty in $\mu$ and $\sigma$.
-- The `REG-1` overlay (`IRRBB_DecayOverlay`) is a separate, constrained profile and never changes a fitted parameter: non-core in the overnight bucket, the core-share cap (90 %, 70 %, 50 %) and the average-maturity cap (5, 4.5, 4 years) by cutoff reduction. The EU 5-year cap attributed to `REG-2` is not applied, because its source is unverified. See [Core Deposit Caps](Core-Deposit-Caps).
+- The `REG-1` overlay (`IRRBB_DecayOverlay`) is a separate, constrained profile and never changes a fitted parameter: non-core in the overnight bucket, the core-share cap (90 %, 70 %, 50 %) and the average-maturity cap (5, 4.5, 4 years) by cutoff reduction. The EU 5-year cap (`REG-2` ¶111, verified) is not applied: it bounds the whole portfolio per currency, which a per-segment overlay cannot test (#35). See [Core Deposit Caps](Core-Deposit-Caps).
 
 ## Implementation
 

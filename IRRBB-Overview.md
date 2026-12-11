@@ -10,14 +10,14 @@ In plain terms, Interest Rate Risk in the Banking Book (IRRBB) is the risk to a 
 
 ## IRRBB at a glance
 
-[![IRRBB at a glance: the EU framework, the two lenses, the shock scenarios, the supervisory outlier tests, behavioral modeling, the standardized approaches, reporting and what changed in 2025–2026](images/irrbb-at-a-glance.png)](https://raw.githubusercontent.com/wiki/danielep71/K-IRRBB-NMDs/files/IRRBB_at_a_glance_A1.pdf)
+[![IRRBB at a glance: the EU framework, the two lenses, the shock scenarios, the supervisory outlier tests, behavioral modeling, the standardized approaches, Basel and EU side by side, and what changed in 2025–2026](images/irrbb-at-a-glance.png)](https://raw.githubusercontent.com/wiki/danielep71/K-IRRBB-NMDs/files/IRRBB_at_a_glance_EU_A1.pdf)
 
-A one-page A1 poster with the state of play on 10 December 2026: from the Basel standard to EU practice, with an Italian-bank checklist. Download: [PDF](https://raw.githubusercontent.com/wiki/danielep71/K-IRRBB-NMDs/files/IRRBB_at_a_glance_A1.pdf) · [PowerPoint](https://raw.githubusercontent.com/wiki/danielep71/K-IRRBB-NMDs/files/IRRBB_at_a_glance_A1.pptx).
+A one-page A1 poster with the state of play on 10 December 2026: the EU framework compared with the Basel standard, with a checklist for an EU bank. Download: [PDF](https://raw.githubusercontent.com/wiki/danielep71/K-IRRBB-NMDs/files/IRRBB_at_a_glance_EU_A1.pdf) · [PowerPoint](https://raw.githubusercontent.com/wiki/danielep71/K-IRRBB-NMDs/files/IRRBB_at_a_glance_EU_A1.pptx).
 
 > [!CAUTION]
-> The poster goes further than the repository's verified register, and the register governs the toolkit. It cites texts the register does not yet hold (CRD Articles 84 and 98, Delegated Regulation (EU) 2024/857, Implementing Regulation (EU) 2024/855, EBA/GL/2026/06, BCBS d578, Banca d'Italia Circular 285) and figures the register lists as not yet verified, such as the EUR shock sizes.
+> The poster goes further than the repository's verified register, and the register governs the toolkit. It cites texts the register does not yet hold (CRD Articles 84, 98, 104 and 104a; CRR Articles 25, 430 and 448; Delegated Regulation (EU) 2024/857; Implementing Regulation (EU) 2024/855; EBA/GL/2026/06; the Basel Framework SRP98 and DIS70; BCBS d578) and figures the register lists as not yet verified, such as the EUR shock sizes.
 >
-> **The EU five-year cap on non-maturity deposits.** The cap exists: EBA Q&A [2023_6807](https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2023_6807) places it in paragraph 111 of the EBA Guidelines EBA/GL/2022/14 (`REG-2`), as a maximum weighted average repricing date of 5 years for retail deposits, wholesale deposits from non-financial customers and operational deposits from financial customers, applied to the full amount, core and non-core. It is not in Delegated Regulation (EU) 2024/856 (`REG-3`), which the register records as setting no such cap. The poster shows it under behavioral modeling with that source. The register still lists `REG-2` as not yet verified, so the toolkit does not apply the cap yet; its verification is tracked in [#35](https://github.com/danielep71/K-IRRBB-NMDs/issues/35) ([Core Deposit Caps](Core-Deposit-Caps)).
+> **The EU five-year cap on non-maturity deposits.** The poster and the register agree: the cap is in paragraph 111 of the EBA Guidelines EBA/GL/2022/14 (`REG-2`, verified on the EBA's own text), not in Delegated Regulation (EU) 2024/856 (`REG-3`). It bounds the weighted average repricing date of retail, non-financial wholesale and operational deposits, on the whole portfolio per currency, core and non-core together. The toolkit's per-segment overlay does not apply it; [#35](https://github.com/danielep71/K-IRRBB-NMDs/issues/35) decides how it is reported ([Core Deposit Caps](Core-Deposit-Caps)).
 
 ## Two measures: EVE and NII
 
@@ -83,7 +83,7 @@ The repository's sources place IRRBB in these texts (details and status on [Regu
 | ID | Text | Status |
 | --- | --- | --- |
 | `REG-1` | BCBS, *Interest rate risk in the banking book*, Standards, April 2016 (BCBS d368); Basel Framework SRP31 | Verified for the listed provisions |
-| `REG-2` | EBA, *Guidelines on IRRBB and CSRBB*, EBA/GL/2022/14 | **Not yet verified** |
+| `REG-2` | EBA, *Guidelines on the management of interest rate risk and credit spread risk arising from non-trading book activities*, EBA/GL/2022/14 | Verified for the listed provisions |
 | `REG-3` | Commission Delegated Regulation (EU) 2024/856, supplementing Directive 2013/36/EU | Verified for the listed provisions |
 
 **Pillar 2.** The repository does not document where IRRBB sits in the Pillar framework or what supervisory review applies. I do not describe it here.

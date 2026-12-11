@@ -31,7 +31,7 @@ The overlay produces a **separate, constrained profile**, labeled with the sourc
 | 1 | Non-core amount in the overnight bucket, not month 1 | `REG-1` ¶114 | Verified |
 | 2 | Core-share cap per segment: 90%, 70%, 50% | `REG-1` ¶113, Table 2 | Verified |
 | 3 | Average-maturity cap on the core: 5, 4.5, 4 years | `REG-1` ¶115, Table 2 | Verified |
-| 3 | EU 5-year cap on NMD average repricing maturity | `REG-2` | **Not yet verified**: provisional, not applied |
+| 3 | EU 5-year cap on the weighted average repricing date of NMDs, whole portfolio per currency | `REG-2` ¶111 | Verified; portfolio-level, **not applied** by the per-segment overlay (#35) |
 | 4 | Supervisory scenarios (six EVE, two NII) and post-shock floor | `REG-3` Art. 1(1)–(2), 3(7), 4(1) | Verified; shock sizes per currency **not yet verified** |
 
 `REG-3` contains no cap on the average repricing maturity of NMDs (Articles 1–6 and Annex, verified). Steps 1–3 with the `REG-1` caps are built in the draft decay model; step 4 is specified, not built. Details: [Core Deposit Caps](Core-Deposit-Caps) and [EVE and NII Scenarios](EVE-and-NII-Scenarios).
@@ -43,7 +43,7 @@ The decay model answers a statistical question: how fast could this balance run 
 Whether a bank may **assume** a given repricing profile is a different question, answered by a regulatory text, for a given framework, in a given scope. A long, well-fitted decay horizon does not answer it:
 
 - The fit can exceed a cap. If the fitted core share is 95% for a retail transactional segment, the `REG-1` cap of 90% binds and the overlay scales the core down (step 2). The fitted 95% is still reported, unchanged.
-- A cap can rest on an unverified source. The EU 5-year cap is attributed to `REG-2`, which is not verified, so the toolkit marks it provisional and does not apply it.
+- A cap can have a different scope from the model. The EU 5-year cap (`REG-2` ¶111) bounds the whole portfolio of retail, non-financial wholesale and operational deposits in each currency, core and non-core together, so a per-segment decay profile cannot show compliance with it on its own.
 - Applicability is a separate decision. Which framework applies, and how regulatory categories map to data segments, must be known before a rule is applied. For example, `WHS_NFC` covers only the non-financial part of `REG-1` wholesale. Applicability decisions are tracked in [#35](https://github.com/danielep71/K-IRRBB-NMDs/issues/35) for the [v0.7.0 milestone](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/Milestones/v0.7.0.md).
 
 ## Rules the toolkit follows

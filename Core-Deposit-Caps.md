@@ -1,6 +1,6 @@
 # 📏 Core Deposit Caps
 
-The verified Basel standard `REG-1` caps, per NMD category, both the share of deposits that may be treated as core and the average maturity of that core; non-core deposits go to the overnight bucket. The verified EU regulation `REG-3` sets no cap on the average repricing maturity of NMDs. An EU 5-year cap is attributed to the EBA guidelines `REG-2`, which are **not yet verified**, so the toolkit does not apply it. This page sets out the caps and how the decay model's overlay applies them.
+The verified Basel standard `REG-1` caps, per NMD category, both the share of deposits that may be treated as core and the average maturity of that core; non-core deposits go to the overnight bucket. The verified EU regulation `REG-3` sets no cap on the average repricing maturity of NMDs. The EU 5-year cap is in the EBA Guidelines `REG-2`, ¶111 (verified). It bounds the whole portfolio per currency rather than a segment, so the per-segment overlay does not apply it yet. This page sets out the caps and how the decay model's overlay applies them.
 
 > [!NOTE]
 > This wiki is a guide, not policy. Where a page differs from the repository, the repository wins. The governing documents for this page are the [model contracts, regulatory overlay](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/MODEL_CONTRACTS.md#regulatory-overlay), the [source register](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/docs/methodology/SOURCES.md) and the overlay code [`src/core/CORE_Overlay.bas`](https://github.com/danielep71/K-IRRBB-NMDs/blob/main/src/core/CORE_Overlay.bas).
@@ -26,9 +26,9 @@ The month values are the toolkit's conversion, used because the decay profile ru
 | Source | Finding | Status |
 | --- | --- | --- |
 | `REG-3`, Delegated Regulation (EU) 2024/856 | **No** cap on the average repricing maturity of NMDs (Articles 1–6 and Annex, pp. 2–7) | Verified |
-| `REG-2`, EBA/GL/2022/14 | An EU 5-year cap on the average repricing maturity of NMDs, as reported by secondary sources; its scope is unknown | **Not yet verified** |
+| `REG-2`, EBA/GL/2022/14 ¶111, p. 39 | The 5-year cap: the weighted average repricing date of retail deposits, wholesale deposits from non-financial customers and operational deposits from financial customers is capped at 5 years, on the full amount, core and non-core, of the aggregate portfolio, separately for each currency; regulated savings (CRR Art. 428f(2)(a)) and deposits with material economic or fiscal constraints on withdrawal are excepted. The EBA states it applies under internal systems (section 5.2) | Verified |
 
-Because `REG-2` is not verified, the 5-year EU cap is **provisional**. The overlay does not apply it and says so in its label. Its verification is part of [#35](https://github.com/danielep71/K-IRRBB-NMDs/issues/35).
+The `REG-1` caps work per category and on the core alone. The EU cap works differently: on the **weighted average** repricing date, on the **full amount**, core and non-core, of the **aggregate portfolio** of the three deposit types, in each currency. A per-segment overlay cannot test it, so the overlay does not apply it and its label says so: `[REG-2 para.111, verified]: portfolio-level, not applied (#35)`. How the toolkit reports a portfolio-level cap is decided in [#35](https://github.com/danielep71/K-IRRBB-NMDs/issues/35).
 
 ## How the toolkit applies the caps
 
@@ -72,7 +72,7 @@ The profile conserves the notional: its buckets sum to $B_0$. The code checks th
 
 ### The label
 
-Every overlay result carries a label with the source ID and verification status of each step, and whether the step was binding. For example, the label states the `REG-1` ¶114, ¶113 and ¶115 steps as verified, each "applied" or "not binding", and ends with the EU 5-year cap marked `REG-2`, unverified, provisional, not applied.
+Every overlay result carries a label with the source ID and verification status of each step, and whether the step was binding. For example, the label states the `REG-1` ¶114, ¶113 and ¶115 steps as verified, each "applied" or "not binding", and ends with the EU 5-year cap marked `REG-2` ¶111, verified, portfolio-level, not applied.
 
 ## Status
 
