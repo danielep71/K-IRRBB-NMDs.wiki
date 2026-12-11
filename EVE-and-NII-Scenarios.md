@@ -28,12 +28,20 @@ $$F(m) = \min(-150 + 3m,\ 0) \ \text{basis points}$$
 
 The bound starts at −150 basis points and rises by 3 basis points per year of maturity until it reaches 0. Where the observed rate is already lower than $F(m)$, the observed rate replaces the bound.
 
+![Shocked yield curves and the post-shock floor: the six EUR scenarios on an illustrative base curve, with a close-up of the first three years where the floor binds](images/irrbb-shocked-curves-floor.png)
+
+The chart applies the six scenarios to one base curve and shows where the floor binds. Three things in it come from outside the verified register, so read it as orientation:
+
+- **The base curve is illustrative**, from 0.25% overnight to about 2.5% at 25 years. It is not market data.
+- **The shocks** use the shapes in BCBS d368, Annex 2, and the EUR sizes in d368, Table 1 (parallel 200, short 250, long 100 basis points). I read both on bis.org on 2026-12-11; neither is in the register yet.
+- **The floor** is the verified one above. On this curve it binds only for parallel down and short rates down, below about one year.
+
 ## What is not verified or not covered
 
 | Item | Status in the repository |
 | --- | --- |
 | Shock sizes per currency | **Not yet verified**; supervisory shock runs stay provisional |
-| Shape of each scenario across maturities | Not covered |
+| Shape of each scenario across maturities | Not covered; the chart above follows BCBS d368, Annex 2, which is not yet in the register |
 | Outlier-test thresholds, what constitutes a large decline | Not covered |
 | Other common modeling and parametric assumptions | Not covered, apart from the floor and the absence of an NMD maturity cap |
 

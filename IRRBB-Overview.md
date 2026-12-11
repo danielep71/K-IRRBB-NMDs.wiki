@@ -50,7 +50,7 @@ This breakdown follows BCBS d368 (`REG-1`). The repository has verified `REG-1` 
 
 ## Supervisory shock scenarios
 
-![The supervisory shock scenarios: parallel up and down for EVE and NII, steepener, flattener, short rates up and down for EVE, and the post-shock floor](images/irrbb-shock-scenarios.png)
+![EUR supervisory shocks by maturity: parallel, short rates, steepener and flattener in basis points from 0 to 25 years, 2016 calibration against the 2024 recalibration](images/irrbb-shocks-eur-by-maturity.png)
 
 What the repository verifies from `REG-3`:
 
@@ -61,7 +61,12 @@ What the repository verifies from `REG-3`:
 
   so the bound starts at −150 basis points and reaches 0 at 50 years. Where the observed rate is already lower, the observed rate replaces the bound.
 
-**Not yet verified:** the shock sizes per currency, and the shape of each scenario across maturities. The panels draw the shapes from the scenario names, in illustrative units. Details on [EVE and NII Scenarios](EVE-and-NII-Scenarios).
+**Not yet in the verified register:** the shock sizes per currency, and the shape of each scenario across maturities. The chart draws them from the Basel texts, which I read on bis.org on 2026-12-11 but have not yet added to the register:
+
+- the shapes from BCBS d368, Annex 2: the short-rate shock fades with maturity as $e^{-t/4}$, the long-rate shock grows as $1-e^{-t/4}$, and steepener and flattener combine the two;
+- the EUR sizes from d368, Table 1 (parallel 200, short 250, long 100 basis points) and from the 2024 recalibration, BCBS d578, Table 2 (225, 350 and 200 basis points), which the Basel Committee asks banks to implement by 1 January 2026.
+
+I have not verified on EUR-Lex which sizes the EU applies. Treat the chart as orientation, not as legal text. Details, and the scenarios on a yield curve with the floor, on [EVE and NII Scenarios](EVE-and-NII-Scenarios).
 
 ## From the balance sheet to ΔEVE and ΔNII
 
